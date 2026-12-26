@@ -51,7 +51,7 @@ pip install -e ".[dev]"
 
 ### 2. Get the free 1-hour Polymarket BTC dataset
 
-1. Load the public 20-table Parquet sample directly from **[Hugging Face (AM20241/polymarket-btc-backtesting-sample)](https://huggingface.co/datasets/AM20241/polymarket-btc-backtesting-sample)** (), **or** download the latest weekly 1-hour BTC archive (including raw  streams) (`umbre-polymarket-btc-free-*.tar.gz`) at **[umbre.trading/free-polymarket-btc-backtesting-data](https://umbre.trading/free-polymarket-btc-backtesting-data)** (no account or payment required).
+1. Load the public 20-table Parquet sample directly from **[Hugging Face (AM20241/polymarket-btc-backtesting-sample)](https://huggingface.co/datasets/AM20241/polymarket-btc-backtesting-sample)** via `huggingface_hub.snapshot_download("AM20241/polymarket-btc-backtesting-sample", repo_type="dataset", local_dir="sample_data")`, **or** download the latest weekly 1-hour BTC archive (including raw `native/*.ndjson.gz` streams) at **[umbre.trading/free-polymarket-btc-backtesting-data](https://umbre.trading/free-polymarket-btc-backtesting-data)** (no account or payment required).
 2. Extract it into `./sample_data`:
 
 ```bash
