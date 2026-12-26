@@ -3,7 +3,8 @@
 Open-source Python starter kit for **Polymarket backtesting** on real Level-2 order books, binary `$0/$1` settlements, dynamic probability-dependent crypto taker fees, and microsecond causal event streams.
 
 - **Interactive L2 Replay (no login):** [umbre.trading/polymarket-backtesting](https://umbre.trading/polymarket-backtesting)
-- **Free Weekly 1-Hour BTC Dataset (20 Parquet tables + NDJSON.gz):** [umbre.trading/free-polymarket-btc-backtesting-data](https://umbre.trading/free-polymarket-btc-backtesting-data)
+- **Hugging Face Parquet Sample (20 tables, instant preview):** [huggingface.co/datasets/AM20241/polymarket-btc-backtesting-sample](https://huggingface.co/datasets/AM20241/polymarket-btc-backtesting-sample)
+- **Free Weekly 1-Hour BTC Archive (Parquet + native NDJSON.gz):** [umbre.trading/free-polymarket-btc-backtesting-data](https://umbre.trading/free-polymarket-btc-backtesting-data)
 - **Multi-Day BTC, ETH & SOL Archives (1d–30d):** [umbre.trading/polymarket-crypto-backtesting-data](https://umbre.trading/polymarket-crypto-backtesting-data)
 - **Versioned Rust Simulation REST API (OpenAPI 3.1):** [umbre.trading/api-ai-agents](https://umbre.trading/api-ai-agents)
 
@@ -50,7 +51,7 @@ pip install -e ".[dev]"
 
 ### 2. Get the free 1-hour Polymarket BTC dataset
 
-1. Download the current weekly 1-hour BTC archive (`umbre-polymarket-btc-free-*.tar.gz`) at **[umbre.trading/free-polymarket-btc-backtesting-data](https://umbre.trading/free-polymarket-btc-backtesting-data)** (no account or payment required).
+1. Load the public 20-table Parquet sample directly from **[Hugging Face (AM20241/polymarket-btc-backtesting-sample)](https://huggingface.co/datasets/AM20241/polymarket-btc-backtesting-sample)** (), **or** download the latest weekly 1-hour BTC archive (including raw  streams) (`umbre-polymarket-btc-free-*.tar.gz`) at **[umbre.trading/free-polymarket-btc-backtesting-data](https://umbre.trading/free-polymarket-btc-backtesting-data)** (no account or payment required).
 2. Extract it into `./sample_data`:
 
 ```bash

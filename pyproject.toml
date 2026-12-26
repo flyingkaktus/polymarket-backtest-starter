@@ -24,6 +24,7 @@ dev = [
 
 [project.urls]
 Homepage = "https://umbre.trading/polymarket-backtesting"
+"Hugging Face Dataset" = "https://huggingface.co/datasets/AM20241/polymarket-btc-backtesting-sample"
 "Free BTC Sample" = "https://umbre.trading/free-polymarket-btc-backtesting-data"
 "Data Packages" = "https://umbre.trading/polymarket-crypto-backtesting-data"
 "Engine REST API" = "https://umbre.trading/api-ai-agents"
