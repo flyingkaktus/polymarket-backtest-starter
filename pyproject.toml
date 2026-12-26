@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "umbre-polymarket-backtest-starter"
+version = "0.1.0"
+description = "Open-source Python, DuckDB, and L2 order-book backtesting starter for Polymarket BTC, ETH, and SOL 5m/15m prediction markets."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["polymarket", "backtesting", "prediction-markets", "orderbook", "parquet", "duckdb", "quantitative-finance"]
+dependencies = [
+  "duckdb>=1.1.0",
+  "pandas>=2.2.0",
+  "pyarrow>=16.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "nbformat>=5.10.0",
+]
+
+[project.urls]
+Homepage = "https://umbre.trading/polymarket-backtesting"
+"Free BTC Sample" = "https://umbre.trading/free-polymarket-btc-backtesting-data"
+"Data Packages" = "https://umbre.trading/polymarket-crypto-backtesting-data"
+"Engine REST API" = "https://umbre.trading/api-ai-agents"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
